@@ -152,3 +152,4 @@ export const categories = [
   { key: 'analysis', label: 'Analysis' },
   { key: 'reaction', label: 'Reactions' },
 ] as const;
+// not sure why
